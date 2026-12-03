@@ -1,0 +1,355 @@
+Reference,Summary,Work type,Status,Priority,Risk category,Owner,Created,Updated,Due date,Resolved,Fix version,Labels,Labels,Blocked by,Blocked since,Description
+RRC-1,CFTC: deadline missed for FX forwards booked in another time zone,Bug,Done,High,Timeliness,Batch Support,2026-04-04,2026-05-03,2026-06-18,2026-05-03,REG 2026.05,,,,,"Issue: Deadline missed for FX forwards booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-2,CFTC: add a check on interest rate swaps booked against interest rate swaps reported,Task,Done,High,Control,Reporting Operations,2026-04-07,2026-05-08,2026-06-21,2026-05-08,REG 2026.05,,,,,"Issue: Add a check on interest rate swaps booked against interest rate swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-3,EU EMIR: expired LEI sent for counterparties on equity swaps,Bug,Done,High,Accuracy,Reference Data,2026-04-07,2026-06-07,2026-06-21,2026-06-07,REG 2026.06,,,,,"Issue: Expired LEI sent for counterparties on equity swaps.
+Impact: Reports are rejected and need manual repair.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-4,CSA: wrong notional currency on cross-currency swaps,Bug,Done,Medium,Accuracy,Reference Data,2026-04-08,2026-05-31,2026-08-06,2026-05-31,REG 2026.05,,,,,"Issue: Wrong notional currency on cross-currency swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-5,EU EMIR: credit default swaps booked after 18:00 missing from the daily file,Bug,Done,Medium,Completeness,Trade Capture Tech,2026-04-10,2026-09-18,2026-08-08,2026-09-18,REG 2026.09,,,,,"Issue: Credit default swaps booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-6,CFTC: product identifier does not match the trade booked for equity swaps,Bug,Done,High,Accuracy,Reference Data,2026-04-12,2026-09-06,2026-06-26,2026-09-06,REG 2026.09,,,,,"Issue: Product identifier does not match the trade booked for equity swaps.
+Impact: Reports fail matching with the other side.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-7,CSA: buyer and seller reversed on credit default swaps,Bug,Done,Medium,Accuracy,Reporting Tech,2026-04-14,2026-08-06,2026-08-12,2026-08-06,REG 2026.08,,,,,"Issue: Buyer and seller reversed on credit default swaps.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-8,EU MiFIR: apply revised rules on which corporate bonds are in scope,Story,Done,Medium,Rule change,Reporting Tech,2026-04-17,2026-06-25,2026-08-15,2026-06-25,REG 2026.06,,,,,"Issue: Apply revised rules on which corporate bonds are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-9,UK EMIR: deadline missed for cross-currency swaps booked in another time zone,Bug,Done,High,Timeliness,Reporting Tech,2026-04-19,2026-07-06,2026-07-03,2026-07-06,REG 2026.07,,,,,"Issue: Deadline missed for cross-currency swaps booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-10,EU EMIR: apply revised rules on which interest rate swaps are in scope,Story,Done,Medium,Rule change,Compliance,2026-04-23,2026-09-21,2026-08-21,2026-09-21,REG 2026.09,,,,,"Issue: Apply revised rules on which interest rate swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-11,UK MiFIR: expired LEI sent for counterparties on corporate bonds,Bug,Done,Medium,Accuracy,Reporting Tech,2026-04-28,2026-08-06,2026-08-26,2026-08-06,REG 2026.08,,,,,"Issue: Expired LEI sent for counterparties on corporate bonds.
+Impact: Reports are rejected and need manual repair.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-12,EU MiFIR: add a check on corporate bonds booked against corporate bonds reported,Task,Done,High,Control,Reporting Operations,2026-05-03,2026-06-11,2026-07-17,2026-06-11,REG 2026.06,,,,,"Issue: Add a check on corporate bonds booked against corporate bonds reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-13,CFTC: late reports for equity swaps when the overnight batch overruns,Bug,Done,High,Timeliness,Reporting Tech,2026-05-04,2026-11-11,2026-07-18,2026-11-11,REG 2026.11,,,,,"Issue: Late reports for equity swaps when the overnight batch overruns.
+Impact: Reports arrive after the regulatory deadline.
+Done when: ten working days pass with no report after the deadline."
+RRC-14,SFTR: duplicate reports sent for amended repos,Bug,Done,Highest,Completeness,Trade Capture Tech,2026-05-04,2026-06-28,2026-06-18,2026-06-28,REG 2026.06,,,,,"Issue: Duplicate reports sent for amended repos.
+Impact: The same trade is counted twice by the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-15,CFTC: replace manual resubmission of credit default swaps with a bulk tool,Story,Done,Low,Efficiency,Reporting Operations,2026-05-06,2026-07-15,,2026-07-15,REG 2026.07,,,,,"Issue: Replace manual resubmission of credit default swaps with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-16,EU EMIR: no reconciliation between the trade store and accepted credit default swaps reports,Task,Done,Medium,Control,Reporting Operations,2026-05-08,2026-07-25,2026-09-05,2026-07-25,REG 2026.07,,,,,"Issue: No reconciliation between the trade store and accepted credit default swaps reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-17,SFTR: remove unused columns from the daily repos report,Story,Done,Low,Efficiency,Reporting Operations,2026-05-12,2026-08-30,,2026-08-30,REG 2026.08,,,,,"Issue: Remove unused columns from the daily repos report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-18,CSA: add a check on interest rate swaps booked against interest rate swaps reported,Task,Done,High,Control,Reporting Tech,2026-05-15,2026-07-25,2026-07-29,2026-07-25,REG 2026.07,,,,,"Issue: Add a check on interest rate swaps booked against interest rate swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-19,EU MiFIR: no reconciliation between the trade store and accepted equities reports,Task,Done,Medium,Control,Reporting Operations,2026-05-17,2026-07-16,2026-09-14,2026-07-16,REG 2026.07,,,,,"Issue: No reconciliation between the trade store and accepted equities reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-20,CSA: no reconciliation between the trade store and accepted interest rate swaps reports,Task,Done,High,Control,Reporting Operations,2026-05-18,2026-07-23,2026-08-01,2026-07-23,REG 2026.07,,,,,"Issue: No reconciliation between the trade store and accepted interest rate swaps reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-21,UK MiFIR: rejection alert for government bonds does not reach the operations inbox,Task,In Progress,Medium,Control,,2026-05-18,2026-11-14,2026-09-15,,REG 2026.12,,,,,"Issue: Rejection alert for government bonds does not reach the operations inbox.
+Impact: Rejected reports wait until someone looks for them.
+Done when: a planted break is raised to the owner within one hour."
+RRC-22,EU EMIR: wrong notional currency on credit default swaps,Bug,Done,High,Accuracy,Reporting Tech,2026-05-19,2026-06-27,2026-08-02,2026-06-27,REG 2026.06,,,,,"Issue: Wrong notional currency on credit default swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-23,UK EMIR: credit default swaps booked after 18:00 missing from the daily file,Bug,Done,Highest,Completeness,Reporting Tech,2026-05-20,2026-06-18,2026-07-04,2026-06-18,REG 2026.06,,,,,"Issue: Credit default swaps booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-24,CFTC: apply revised rules on which equity swaps are in scope,Story,Done,Medium,Rule change,Reporting Tech,2026-05-21,2026-07-12,2026-09-18,2026-07-12,REG 2026.07,,,,,"Issue: Apply revised rules on which equity swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-25,UK EMIR: replace manual resubmission of FX forwards with a bulk tool,Story,Done,Low,Efficiency,Reporting Operations,2026-05-24,2026-09-24,,2026-09-24,REG 2026.09,,,,,"Issue: Replace manual resubmission of FX forwards with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-26,CFTC: show equity swaps rejections by cause on one dashboard,Story,Done,Low,Efficiency,Reporting Tech,2026-05-30,2026-10-25,,2026-10-25,REG 2026.10,,,,,"Issue: Show equity swaps rejections by cause on one dashboard.
+Impact: Saves time in the daily review.
+Done when: the team confirms the saving after two weeks of use."
+RRC-27,CFTC: product identifier does not match the trade booked for FX forwards,Bug,Done,High,Accuracy,Reference Data,2026-05-31,2026-08-24,2026-08-14,2026-08-24,REG 2026.08,,,,,"Issue: Product identifier does not match the trade booked for FX forwards.
+Impact: Reports fail matching with the other side.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-28,SFTR: matching breaks not split by cause for securities loans,Task,Done,Medium,Control,Reporting Operations,2026-06-01,2026-10-15,2026-09-29,2026-10-15,REG 2026.10,,,,,"Issue: Matching breaks not split by cause for securities loans.
+Impact: Repeat causes cannot be seen or fixed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-29,CFTC: wrong notional currency on FX forwards,Bug,Done,Medium,Accuracy,Reference Data,2026-06-01,2026-08-30,2026-09-29,2026-08-30,REG 2026.08,,,,,"Issue: Wrong notional currency on FX forwards.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-30,EU EMIR: branch trades in credit default swaps excluded by the eligibility rule,Bug,Done,Highest,Completeness,Reporting Tech,2026-06-03,2026-08-23,2026-07-18,2026-08-23,REG 2026.08,,,,,"Issue: Branch trades in credit default swaps excluded by the eligibility rule.
+Impact: A group of reportable trades never reaches the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-31,CSA: product identifier does not match the trade booked for credit default swaps,Bug,Done,High,Accuracy,Reference Data,2026-06-03,2026-09-19,2026-08-17,2026-09-19,REG 2026.09,,,,,"Issue: Product identifier does not match the trade booked for credit default swaps.
+Impact: Reports fail matching with the other side.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-32,CFTC: add a check on credit default swaps booked against credit default swaps reported,Task,Done,High,Control,Reporting Tech,2026-06-08,2026-10-13,2026-08-22,2026-10-13,REG 2026.10,,,,,"Issue: Add a check on credit default swaps booked against credit default swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-33,CSA: maturity date shown as the settlement date on cross-currency swaps,Bug,In Testing,Low,Accuracy,Reference Data,2026-06-10,2026-10-31,2026-10-08,,REG 2026.12,,,,,"Issue: Maturity date shown as the settlement date on cross-currency swaps.
+Impact: Term of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-34,UK EMIR: buyer and seller reversed on interest rate swaps,Bug,Done,High,Accuracy,Reporting Tech,2026-06-12,2026-09-21,2026-08-26,2026-09-21,REG 2026.09,,,,,"Issue: Buyer and seller reversed on interest rate swaps.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-35,UK EMIR: wrong notional currency on interest rate swaps,Bug,Done,High,Accuracy,Reference Data,2026-06-12,2026-07-10,2026-08-26,2026-07-10,REG 2026.07,,,,,"Issue: Wrong notional currency on interest rate swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-36,CSA: update cross-currency swaps validation to the new schema version,Story,Done,Medium,Rule change,Compliance,2026-06-14,2026-09-13,2026-10-12,2026-09-13,REG 2026.09,,,,,"Issue: Update cross-currency swaps validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-37,SFTR: early terminations of securities loans not sent to the trade repository,Bug,Done,High,Completeness,Reporting Tech,2026-06-21,2026-07-09,2026-09-04,2026-07-09,REG 2026.07,,,,,"Issue: Early terminations of securities loans not sent to the trade repository.
+Impact: Closed trades still show as live at the repository.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-38,UK MiFIR: corporate bonds booked after 18:00 missing from the daily file,Bug,Done,Highest,Completeness,Reporting Tech,2026-06-22,2026-07-16,2026-08-06,2026-07-16,REG 2026.07,,,,,"Issue: Corporate bonds booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-39,CSA: FX forwards booked after 18:00 missing from the daily file,Bug,Done,Medium,Completeness,Trade Capture Tech,2026-06-23,2026-08-06,2026-10-21,2026-08-06,REG 2026.08,,,,,"Issue: FX forwards booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-40,EU MiFIR: show corporate bonds rejections by cause on one dashboard,Story,Done,Medium,Efficiency,Reporting Tech,2026-06-23,2026-07-27,2026-10-21,2026-07-27,REG 2026.07,,,,,"Issue: Show corporate bonds rejections by cause on one dashboard.
+Impact: Saves time in the daily review.
+Done when: the team confirms the saving after two weeks of use."
+RRC-41,CFTC: new reportable field for equity swaps,Story,Done,High,Rule change,Reporting Tech,2026-06-26,2026-08-18,2026-09-09,2026-08-18,REG 2026.08,,,,,"Issue: New reportable field for equity swaps.
+Impact: Reports will be incomplete after the rule date.
+Done when: test reports are accepted against the new rules."
+RRC-42,EU EMIR: branch trades in interest rate swaps excluded by the eligibility rule,Bug,Done,High,Completeness,Reporting Tech,2026-06-27,2026-08-02,2026-09-10,2026-08-02,REG 2026.08,,,,,"Issue: Branch trades in interest rate swaps excluded by the eligibility rule.
+Impact: A group of reportable trades never reaches the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-43,EU EMIR: duplicate reports sent for amended credit default swaps,Bug,Done,Highest,Completeness,Trade Capture Tech,2026-07-01,2026-08-18,2026-08-15,2026-08-18,REG 2026.08,,,,,"Issue: Duplicate reports sent for amended credit default swaps.
+Impact: The same trade is counted twice by the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-44,UK EMIR: wrong notional currency on cross-currency swaps,Bug,Done,High,Accuracy,Reporting Tech,2026-07-03,2026-08-23,2026-09-16,2026-08-23,REG 2026.08,,,,,"Issue: Wrong notional currency on cross-currency swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-45,EU EMIR: deadline missed for equity swaps booked in another time zone,Bug,Done,Medium,Timeliness,Reporting Tech,2026-07-10,2026-08-18,2026-11-07,2026-08-18,REG 2026.08,,,,,"Issue: Deadline missed for equity swaps booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-46,UK MiFIR: update corporate bonds validation to the new schema version,Story,Ready for Release,High,Rule change,Reporting Tech,2026-07-12,2026-10-31,,,REG 2026.12,compliance-priority,,,,"Issue: Update corporate bonds validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-47,CFTC: wrong notional currency on equity swaps,Bug,Done,Medium,Accuracy,Reporting Tech,2026-07-15,2026-09-03,2026-11-12,2026-09-03,REG 2026.09,,,,,"Issue: Wrong notional currency on equity swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-48,EU EMIR: add a check on credit default swaps booked against credit default swaps reported,Task,In Progress,Medium,Control,Reporting Operations,2026-07-16,2026-11-22,2026-11-13,,REG 2027.02,,,,,"Issue: Add a check on credit default swaps booked against credit default swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-49,UK EMIR: update FX forwards validation to the new schema version,Story,Done,High,Rule change,Compliance,2026-07-18,2026-08-23,2026-10-01,2026-08-23,REG 2026.08,,,,,"Issue: Update FX forwards validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-50,SFTR: replace manual resubmission of repos with a bulk tool,Story,Done,Medium,Efficiency,Reporting Tech,2026-07-18,2026-11-17,2026-11-15,2026-11-17,REG 2026.11,,,,,"Issue: Replace manual resubmission of repos with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-51,CSA: buyer and seller reversed on interest rate swaps,Bug,Done,High,Accuracy,Reporting Tech,2026-07-20,2026-08-14,2026-10-03,2026-08-14,REG 2026.08,,,,,"Issue: Buyer and seller reversed on interest rate swaps.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-52,UK MiFIR: equities booked after 18:00 missing from the daily file,Bug,Done,Highest,Completeness,Reporting Tech,2026-07-23,2026-08-11,2026-09-06,2026-08-11,REG 2026.08,,,,,"Issue: Equities booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-53,CSA: rejection alert for credit default swaps does not reach the operations inbox,Task,In Testing,Low,Control,Reporting Operations,2026-07-24,2026-10-31,,,REG 2026.12,,,,,"Issue: Rejection alert for credit default swaps does not reach the operations inbox.
+Impact: Rejected reports wait until someone looks for them.
+Done when: a planted break is raised to the owner within one hour."
+RRC-54,CSA: remove unused columns from the daily FX forwards report,Story,In Testing,Low,Efficiency,Reporting Tech,2026-07-26,2026-11-14,,,REG 2026.12,,,,,"Issue: Remove unused columns from the daily FX forwards report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-55,EU MiFIR: remove unused columns from the daily equities report,Story,In Progress,Medium,Efficiency,Reporting Operations,2026-07-29,2026-12-02,2026-11-26,,REG 2027.02,,,,,"Issue: Remove unused columns from the daily equities report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-56,UK EMIR: wrong notional currency on credit default swaps,Bug,Done,High,Accuracy,Reporting Tech,2026-07-31,2026-08-22,2026-10-14,2026-08-22,REG 2026.08,,,,,"Issue: Wrong notional currency on credit default swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-57,UK EMIR: buyer and seller reversed on cross-currency swaps,Bug,Done,Highest,Accuracy,Reference Data,2026-08-01,2026-09-08,2026-09-15,2026-09-08,REG 2026.09,,,,,"Issue: Buyer and seller reversed on cross-currency swaps.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-58,UK EMIR: replace manual resubmission of cross-currency swaps with a bulk tool,Story,In Progress,Medium,Efficiency,Reporting Operations,2026-08-02,2026-11-14,2026-11-30,,REG 2027.01,blocked,,No developer assigned,2026-11-21,"Issue: Replace manual resubmission of cross-currency swaps with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-59,EU EMIR: late reports for interest rate swaps when the overnight batch overruns,Bug,Done,Medium,Timeliness,Reporting Tech,2026-08-05,2026-09-30,2026-12-03,2026-09-30,REG 2026.09,,,,,"Issue: Late reports for interest rate swaps when the overnight batch overruns.
+Impact: Reports arrive after the regulatory deadline.
+Done when: ten working days pass with no report after the deadline."
+RRC-60,CSA: maturity date shown as the settlement date on interest rate swaps,Bug,Done,Medium,Accuracy,Reporting Tech,2026-08-06,2026-10-22,2026-12-04,2026-10-22,REG 2026.10,,,,,"Issue: Maturity date shown as the settlement date on interest rate swaps.
+Impact: Term of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-61,EU MiFIR: deadline missed for equities booked in another time zone,Bug,Done,High,Timeliness,Reporting Tech,2026-08-07,2026-11-28,2026-10-21,2026-11-28,REG 2026.11,,,,,"Issue: Deadline missed for equities booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-62,UK MiFIR: deadline missed for corporate bonds booked in another time zone,Bug,Done,Highest,Timeliness,Batch Support,2026-08-10,2026-09-05,2026-09-24,2026-09-05,REG 2026.09,,,,,"Issue: Deadline missed for corporate bonds booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-63,UK EMIR: remove unused columns from the daily credit default swaps report,Story,In Testing,Low,,Reporting Operations,2026-08-11,2026-12-03,,,REG 2026.12,,,,,"Issue: Remove unused columns from the daily credit default swaps report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-64,UK EMIR: late reports for credit default swaps when the overnight batch overruns,Bug,In Progress,High,Timeliness,Batch Support,2026-08-11,2026-11-14,2026-10-25,,REG 2027.02,,,,,"Please fix, see email."
+RRC-65,CFTC: remove unused columns from the daily credit default swaps report,Story,Ready for Release,Medium,Efficiency,Reporting Tech,2026-08-13,2026-12-01,2026-12-11,,REG 2026.12,,,,,"Issue: Remove unused columns from the daily credit default swaps report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-66,UK MiFIR: branch trades in equities excluded by the eligibility rule,Bug,Done,High,Completeness,Reporting Tech,2026-08-15,2026-09-16,2026-10-29,2026-09-16,REG 2026.09,,,,,"Issue: Branch trades in equities excluded by the eligibility rule.
+Impact: A group of reportable trades never reaches the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-67,CFTC: new reportable field for FX forwards,Story,Done,High,Rule change,Compliance,2026-08-17,2026-09-27,2026-10-31,2026-09-27,REG 2026.09,,,,,"Issue: New reportable field for FX forwards.
+Impact: Reports will be incomplete after the rule date.
+Done when: test reports are accepted against the new rules."
+RRC-68,UK EMIR: deadline missed for FX forwards booked in another time zone,Bug,Done,Highest,Timeliness,Batch Support,2026-08-20,2026-10-31,2026-10-04,2026-10-31,REG 2026.10,,,,,"Issue: Deadline missed for FX forwards booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-69,CSA: remove unused columns from the daily equity swaps report,Story,Done,Medium,Efficiency,Reporting Tech,2026-08-21,2026-12-04,2026-12-19,2026-12-04,REG 2026.12,,,,,"Issue: Remove unused columns from the daily equity swaps report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-70,UK EMIR: duplicate reports sent for amended cross-currency swaps,Bug,Done,Medium,Completeness,Trade Capture Tech,2026-08-22,2026-11-28,2026-12-20,2026-11-28,REG 2026.11,,,,,"Issue: Duplicate reports sent for amended cross-currency swaps.
+Impact: The same trade is counted twice by the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-71,EU MiFIR: rejection alert for corporate bonds does not reach the operations inbox,Task,Done,High,Control,Reporting Operations,2026-08-24,2026-10-07,2026-11-07,2026-10-07,REG 2026.10,,,,,"Issue: Rejection alert for corporate bonds does not reach the operations inbox.
+Impact: Rejected reports wait until someone looks for them.
+Done when: a planted break is raised to the owner within one hour."
+RRC-72,EU MiFIR: buyer and seller reversed on government bonds,Bug,Done,High,Accuracy,Reporting Tech,2026-08-29,2026-10-24,2026-11-12,2026-10-24,REG 2026.10,,,,,"Issue: Buyer and seller reversed on government bonds.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-73,SFTR: remove unused columns from the daily securities loans report,Story,Done,Medium,Efficiency,Reporting Operations,2026-09-03,2026-11-02,2027-01-01,2026-11-02,REG 2026.11,,,,,"Issue: Remove unused columns from the daily securities loans report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-74,UK EMIR: add a check on credit default swaps booked against credit default swaps reported,Task,Done,High,Control,Reporting Tech,2026-09-05,2026-10-08,2026-11-19,2026-10-08,REG 2026.10,,,,,"Issue: Add a check on credit default swaps booked against credit default swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-75,EU MiFIR: new reportable field for government bonds,Story,Done,High,Rule change,Reporting Tech,2026-09-14,2026-11-11,2026-11-28,2026-11-11,REG 2026.11,,,,,"Issue: New reportable field for government bonds.
+Impact: Reports will be incomplete after the rule date.
+Done when: test reports are accepted against the new rules."
+RRC-76,EU MiFIR: equities booked after 18:00 missing from the daily file,Bug,Done,Medium,Completeness,Trade Capture Tech,2026-09-15,2026-10-26,2027-01-13,2026-10-26,REG 2026.10,,,,,"Issue: Equities booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-77,UK MiFIR: duplicate reports sent for amended corporate bonds,Bug,In Testing,High,Completeness,Trade Capture Tech,2026-09-16,2026-11-26,2026-11-30,,REG 2026.12,,,,,"Issue: Duplicate reports sent for amended corporate bonds.
+Impact: The same trade is counted twice by the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-78,UK EMIR: late reports for interest rate swaps when the overnight batch overruns,Bug,Done,Highest,Timeliness,Batch Support,2026-09-16,2026-10-28,2026-10-31,2026-10-28,REG 2026.10,,,,,"Issue: Late reports for interest rate swaps when the overnight batch overruns.
+Impact: Reports arrive after the regulatory deadline.
+Done when: ten working days pass with no report after the deadline."
+RRC-79,CSA: product identifier does not match the trade booked for FX forwards,Bug,In Progress,Low,Accuracy,Reference Data,2026-09-25,2026-12-02,2027-01-23,,REG 2027.01,,,,,"Issue: Product identifier does not match the trade booked for FX forwards.
+Impact: Reports fail matching with the other side.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-80,UK MiFIR: show corporate bonds rejections by cause on one dashboard,Story,In Testing,Low,Efficiency,Reporting Tech,2026-09-27,2026-11-14,,,REG 2026.12,,,,,"Please fix, see email."
+RRC-81,EU EMIR: no reconciliation between the trade store and accepted cross-currency swaps reports,Task,Done,High,Control,Reporting Operations,2026-09-29,2026-10-29,2026-12-13,2026-10-29,REG 2026.10,,,,,"Issue: No reconciliation between the trade store and accepted cross-currency swaps reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-82,CFTC: no reconciliation between the trade store and accepted credit default swaps reports,Task,Done,Medium,Control,Reporting Tech,2026-10-02,2026-10-23,2027-01-30,2026-10-23,REG 2026.10,,,,,"Issue: No reconciliation between the trade store and accepted credit default swaps reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-83,CFTC: credit default swaps booked after 18:00 missing from the daily file,Bug,In Testing,Medium,Accuracy,Reporting Tech,2026-10-03,2026-11-22,2027-01-31,,REG 2026.12,,,,,"Issue: Credit default swaps booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-84,UK EMIR: add a check on interest rate swaps booked against interest rate swaps reported,Task,Ready for Release,High,Control,Reporting Operations,2026-10-04,2026-12-02,2026-12-18,,REG 2026.12,,,,,"Issue: Add a check on interest rate swaps booked against interest rate swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-85,EU EMIR: buyer and seller reversed on FX forwards,Bug,Done,High,Accuracy,Reference Data,2026-10-05,2026-11-19,2026-12-19,2026-11-19,REG 2026.11,,,,,"Issue: Buyer and seller reversed on FX forwards.
+Impact: Direction of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-86,SFTR: deadline missed for securities loans booked in another time zone,Bug,Done,Medium,Timeliness,Batch Support,2026-10-07,2026-10-30,2027-02-04,2026-10-30,REG 2026.10,,,,,"Issue: Deadline missed for securities loans booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-87,CFTC: rejection alert for credit default swaps does not reach the operations inbox,Task,In Progress,Medium,Control,Reporting Tech,2026-10-10,2026-12-01,2027-02-07,,REG 2027.01,,,,,"Issue: Rejection alert for credit default swaps does not reach the operations inbox.
+Impact: Rejected reports wait until someone looks for them.
+Done when: a planted break is raised to the owner within one hour."
+RRC-88,EU EMIR: update interest rate swaps validation to the new schema version,Story,In Progress,Medium,Control,Reporting Tech,2026-10-11,2026-12-03,2027-02-08,,REG 2027.01,,,,,"Issue: Update interest rate swaps validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-89,EU EMIR: rejection alert for credit default swaps does not reach the operations inbox,Task,In Progress,Medium,Control,Reporting Operations,2026-10-15,2026-12-03,2027-02-12,,REG 2027.01,,,,,"Issue: Rejection alert for credit default swaps does not reach the operations inbox.
+Impact: Rejected reports wait until someone looks for them.
+Done when: a planted break is raised to the owner within one hour."
+RRC-90,CFTC: apply revised rules on which cross-currency swaps are in scope,Story,In Progress,Medium,Rule change,,2026-10-16,2026-12-02,2027-02-13,,REG 2027.01,,,,,"Issue: Apply revised rules on which cross-currency swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-91,UK MiFIR: remove unused columns from the daily government bonds report,Story,In Progress,Low,Efficiency,Reporting Tech,2026-10-19,2026-12-02,,,REG 2027.02,,,,,"Issue: Remove unused columns from the daily government bonds report.
+Impact: Makes the daily report easier to read.
+Done when: the team confirms the saving after two weeks of use."
+RRC-92,EU MiFIR: update government bonds validation to the new schema version,Story,In Progress,Medium,Rule change,,2026-10-20,2026-11-26,2027-02-17,,REG 2027.01,blocked,,Compliance ruling needed on scope,2026-11-24,"Issue: Update government bonds validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-93,EU EMIR: replace manual resubmission of equity swaps with a bulk tool,Story,Done,Low,Efficiency,Reporting Tech,2026-10-21,2026-11-15,,2026-11-15,REG 2026.11,,,,,"Issue: Replace manual resubmission of equity swaps with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-94,CSA: expired LEI sent for counterparties on equity swaps,Bug,In Progress,High,Accuracy,Reference Data,2026-10-23,2026-11-26,2027-01-06,,REG 2026.12,compliance-priority,,,,"Please fix, see email."
+RRC-95,EU EMIR: update FX forwards validation to the new schema version,Story,In Progress,High,Rule change,Reporting Tech,2026-10-23,2026-11-14,2027-01-06,,REG 2026.12,compliance-priority,blocked,Vendor release delayed,2026-11-02,"Issue: Update FX forwards validation to the new schema version.
+Impact: Reports will be rejected once the schema changes.
+Done when: test reports are accepted against the new rules."
+RRC-96,EU MiFIR: no reconciliation between the trade store and accepted government bonds reports,Task,In Progress,Medium,Control,Reporting Tech,2026-10-29,2026-12-01,2027-02-26,,REG 2026.12,,,,,"Issue: No reconciliation between the trade store and accepted government bonds reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-97,UK EMIR: maturity date shown as the settlement date on FX forwards,Bug,In Progress,Medium,Accuracy,Reference Data,2026-10-31,2026-11-14,2027-02-28,,REG 2027.02,,,,,"Issue: Maturity date shown as the settlement date on FX forwards.
+Impact: Term of the trade is misreported.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-98,EU MiFIR: wrong notional currency on corporate bonds,Bug,In Progress,High,Accuracy,Reference Data,2026-11-04,2026-12-01,2027-01-18,,REG 2027.02,compliance-priority,,,,"Issue: Wrong notional currency on corporate bonds.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-99,EU MiFIR: expired LEI sent for counterparties on corporate bonds,Bug,In Progress,High,Accuracy,Reporting Tech,2026-11-06,2026-11-26,2027-01-20,,,compliance-priority,blocked,Counterparty data not loaded in the test system,2026-11-19,"Issue: Expired LEI sent for counterparties on corporate bonds.
+Impact: Reports are rejected and need manual repair.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-100,UK MiFIR: wrong notional currency on equities,Bug,In Progress,High,Accuracy,Reference Data,2026-11-09,2026-11-22,2027-01-23,,,compliance-priority,,,,"Issue: Wrong notional currency on equities.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-101,CSA: wrong notional currency on FX forwards,Bug,In Progress,Highest,Accuracy,Reference Data,2026-11-10,2026-12-03,2026-12-25,,REG 2027.02,,,,,"Issue: Wrong notional currency on FX forwards.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-102,UK EMIR: no reconciliation between the trade store and accepted cross-currency swaps reports,Task,To Do,Medium,Control,Reporting Tech,2026-11-11,2026-12-02,2027-03-11,,REG 2027.02,,,,,"Issue: No reconciliation between the trade store and accepted cross-currency swaps reports.
+Impact: A missed trade would not be noticed.
+Done when: a planted break is raised to the owner within one hour."
+RRC-103,UK EMIR: apply revised rules on which equity swaps are in scope,Story,In Progress,High,Rule change,Compliance,2026-11-11,2026-11-14,2027-01-25,,REG 2026.12,blocked,,Vendor release delayed,2026-11-30,"Issue: Apply revised rules on which equity swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-104,EU EMIR: early terminations of cross-currency swaps not sent to the trade repository,Bug,To Do,Medium,Completeness,Trade Capture Tech,2026-11-12,2026-12-02,2027-03-12,,REG 2027.02,,,,,"Issue: Early terminations of cross-currency swaps not sent to the trade repository.
+Impact: Closed trades still show as live at the repository.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-105,CSA: wrong notional currency on interest rate swaps,Bug,To Do,Medium,Efficiency,Reporting Tech,2026-11-14,2026-12-02,2027-03-14,,REG 2027.02,,,,,"Issue: Wrong notional currency on interest rate swaps.
+Impact: Trade size is misstated in accepted reports.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-106,EU MiFIR: add a check on government bonds booked against government bonds reported,Task,In Progress,High,Control,Reporting Tech,2026-11-15,2026-12-02,2027-01-29,,REG 2027.01,,,,,"Issue: Add a check on government bonds booked against government bonds reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
+RRC-107,UK EMIR: apply revised rules on which cross-currency swaps are in scope,Story,In Progress,High,Rule change,Compliance,2026-11-16,2026-11-16,2027-01-30,,REG 2026.12,compliance-priority,blocked,Compliance ruling needed on scope,2026-11-18,"Issue: Apply revised rules on which cross-currency swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-108,SFTR: early terminations of repos not sent to the trade repository,Bug,In Progress,Highest,Completeness,Trade Capture Tech,2026-11-18,2026-11-29,2027-01-02,,REG 2027.02,,,,,"Issue: Early terminations of repos not sent to the trade repository.
+Impact: Closed trades still show as live at the repository.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-109,EU EMIR: early terminations of credit default swaps not sent to the trade repository,Bug,To Do,Low,Completeness,Trade Capture Tech,2026-11-18,2026-12-01,2027-03-18,,REG 2027.02,,,,,"Issue: Early terminations of credit default swaps not sent to the trade repository.
+Impact: Closed trades still show as live at the repository.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-110,CSA: apply revised rules on which interest rate swaps are in scope,Story,To Do,High,Rule change,Compliance,2026-11-20,2026-11-26,2027-02-03,,REG 2027.02,compliance-priority,,,,"Issue: Apply revised rules on which interest rate swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-111,CFTC: product identifier does not match the trade booked for credit default swaps,Bug,To Do,High,Accuracy,Reference Data,2026-11-20,2026-12-01,2027-02-03,,,,,,,"Issue: Product identifier does not match the trade booked for credit default swaps.
+Impact: Reports fail matching with the other side.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-112,UK EMIR: apply revised rules on which credit default swaps are in scope,Story,In Progress,Medium,Rule change,Compliance,2026-11-21,2026-11-29,2027-03-21,,REG 2027.02,blocked,,Vendor release delayed,2026-11-27,"Issue: Apply revised rules on which credit default swaps are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-113,UK MiFIR: new reportable field for government bonds,Story,To Do,High,Rule change,Reporting Tech,2026-11-21,2026-11-21,,,REG 2027.01,compliance-priority,,,,"Issue: New reportable field for government bonds.
+Impact: Reports will be incomplete after the rule date.
+Done when: test reports are accepted against the new rules."
+RRC-114,SFTR: deadline missed for repos booked in another time zone,Bug,To Do,Highest,Timeliness,Reporting Tech,2026-11-22,2026-12-02,2027-01-06,,,compliance-priority,,,,"Issue: Deadline missed for repos booked in another time zone.
+Impact: A daily set of reports arrives one day late.
+Done when: ten working days pass with no report after the deadline."
+RRC-115,EU EMIR: duplicate reports sent for amended interest rate swaps,Bug,In Progress,Highest,Completeness,Reporting Tech,2026-11-22,2026-11-22,2027-01-06,,REG 2027.02,compliance-priority,,,,"Issue: Duplicate reports sent for amended interest rate swaps.
+Impact: The same trade is counted twice by the regulator.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-116,EU EMIR: replace manual resubmission of interest rate swaps with a bulk tool,Story,To Do,Medium,Efficiency,Reporting Tech,2026-11-24,2026-12-01,2027-03-24,,REG 2027.02,,,,,"Issue: Replace manual resubmission of interest rate swaps with a bulk tool.
+Impact: Saves analyst time, no effect on what is reported.
+Done when: the team confirms the saving after two weeks of use."
+RRC-117,SFTR: repos booked after 18:00 missing from the daily file,Bug,In Progress,Highest,Completeness,Reporting Tech,2026-11-25,2026-11-26,,,REG 2026.12,blocked,,Upstream booking fix not scheduled,2026-11-25,"Issue: Repos booked after 18:00 missing from the daily file.
+Impact: Trades are not reported until the next run picks them up.
+Done when: every in-scope trade in a 10-day test sample is reported once."
+RRC-118,CFTC: expired LEI sent for counterparties on FX forwards,Bug,To Do,High,,Reporting Tech,2026-11-29,2026-12-03,2027-02-12,,REG 2027.02,compliance-priority,,,,"Issue: Expired LEI sent for counterparties on FX forwards.
+Impact: Reports are rejected and need manual repair.
+Done when: the field is right on every trade in a 10-day test sample."
+RRC-119,SFTR: apply revised rules on which securities loans are in scope,Story,To Do,High,Rule change,Compliance,2026-11-30,2026-11-30,2027-02-13,,,,,,,"Issue: Apply revised rules on which securities loans are in scope.
+Impact: Trades may be reported that should not be.
+Done when: test reports are accepted against the new rules."
+RRC-120,CFTC: add a check on cross-currency swaps booked against cross-currency swaps reported,Task,To Do,High,,Reporting Operations,2026-12-02,2026-12-02,2027-02-15,,REG 2027.02,,,,,"Issue: Add a check on cross-currency swaps booked against cross-currency swaps reported.
+Impact: Volume drops are only found by hand.
+Done when: a planted break is raised to the owner within one hour."
